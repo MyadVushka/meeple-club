@@ -6,7 +6,7 @@
 
 :root {
     --font-main: "Bricolage Grotesque", system-ui, sans-serif;
-
+    --font-hand: "Caveat", cursive;
     
     --navy: #1B1B3A;
     --yellow: #FFD84D;
@@ -324,6 +324,79 @@ p, h1, h2, h3, h4, h5, h6 {
         }
     }
 }
+
+.section-games {
+    padding: var(--space-xl) var(--space-m);
+}
+
+.section-games__grid {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template: repeat(auto-fix, minmax(240px, 1fr));
+    gap: var(--space-l);
+}
+
+.game {
+    overflow: hidden;
+    border: 3px solid var(--color-border);
+    border-radius: 18px;
+    background-color: var(--color-surface);
+    box-shadow: 6px 6px 0 var(--color-border);
+}
+
+.game__cover {
+    height: 160px;
+    display: grid;
+    place-items: center;
+    border-bottom: 3px solid var(--color-border);
+
+    > img {
+        width: 80px;
+    }
+}
+
+.game__cover_sky {
+    background-color: var(--sky);
+}
+
+.game__cover_yellow {
+    background-color: var(--yellow);
+}
+
+.game__cover_coral {
+    background-color: var(--coral);
+}
+
+.game__cover_teal {
+    background-color: var(--teal);
+}
+
+.game__info {
+    padding: var(--space-m);
+
+    > h3 {
+        margin-bottom: var(--space-s);
+        font-size: 22px;
+        line-height: 1.2;
+    }
+}
+
+.game__tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+
+    > li {
+        padding: 4px 10px;
+        border: 2px solid var(--color-border);
+        border-radius: calc(infinity * 1px);
+        font-size: 14px;
+        font-weight: 600;
+    }
+}
+
 
 @media (min-width: 700px) {
     html {
